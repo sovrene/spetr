@@ -1,0 +1,19 @@
+{
+  "name": "spetr",
+  "version": "0.0.1",
+  "private": true,
+  "workspaces": [
+    "apps/web",
+    "packages/worker",
+    "packages/db",
+    "packages/shared"
+  ],
+  "scripts": {
+    "build": "bun run --filter '*' build",
+    "test": "bun run --filter '*' test",
+    "typecheck": "bun run --filter '*' typecheck"
+  },
+  "devDependencies": {
+    "typescript": "^5.5.0"
+  }
+}
